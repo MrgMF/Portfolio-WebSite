@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Fodie Marega</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- En-tête avec navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Fodie Marega</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="game.html" class="btn-game">🎮 Jeu Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section Accueil / Hero -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h2>Bonjour, je suis</h2>
+            <h1 class="titre-principal">Fodie Marega</h1>
+            <p class="sous-titre">Développeur Full Stack</p>
+            <p class="description">Passionné par le développement web et les nouvelles technologies</p>
+            <div class="hero-buttons">
+                <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                <a href="game.html" class="btn btn-secondary">🎮 Jouer au jeu</a>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <div class="code-animation">
+                <span class="code-line">&lt;code&gt;</span>
+                <span class="code-line">  Créer l'impossible</span>
+                <span class="code-line">&lt;/code&gt;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="section-apropos">
+        <div class="container">
+            <h2 class="section-titre">À Propos de Moi</h2>
+            <div class="apropos-content">
+                <div class="apropos-texte">
+                    <p>Je suis un développeur Full Stack passionné avec une expertise en JavaScript, Node.js et React. J'aime créer des applications web innovantes et résoudre des problèmes complexes.</p>
+                    <p>Mon parcours m'a permis de travailler sur divers projets, des plateformes e-commerce aux applications de gestion d'entreprise. Je suis constamment à la recherche de nouveaux défis et d'opportunités d'apprentissage.</p>
+                    <div class="apropos-info">
+                        <div class="info-item">
+                            <strong>📧 Email:</strong>
+                            <span>contact@fodiemarega.com</span>
+                        </div>
+                        <div class="info-item">
+                            <strong>📍 Localisation:</strong>
+                            <span>Paris, France</span>
+                        </div>
+                        <div class="info-item">
+                            <strong>💼 Disponibilité:</strong>
+                            <span>Ouvert aux opportunités</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section-competences">
+        <div class="container">
+            <h2 class="section-titre">Compétences</h2>
+            <div class="competences-grid" id="competencesGrid">
+                <!-- Les compétences seront ajoutées dynamiquement par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="section-projets">
+        <div class="container">
+            <h2 class="section-titre">Mes Projets</h2>
+            <p class="section-description">Découvrez mes réalisations ou jouez au jeu pour une expérience interactive !</p>
+            <div class="projets-grid" id="projetsGrid">
+                <!-- Les projets seront ajoutés dynamiquement par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Expérience -->
+    <section id="experience" class="section-experience">
+        <div class="container">
+            <h2 class="section-titre">Expérience Professionnelle</h2>
+            <div class="timeline" id="experienceTimeline">
+                <!-- L'expérience sera ajoutée dynamiquement par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section-contact">
+        <div class="container">
+            <h2 class="section-titre">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Travaillons ensemble !</h3>
+                    <p>Vous avez un projet en tête ? N'hésitez pas à me contacter.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="icon">📧</span>
+                            <a href="mailto:contact@fodiemarega.com">contact@fodiemarega.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">💼</span>
+                            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">🐙</span>
+                            <a href="https://github.com" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Fodie Marega. Tous droits réservés.</p>
+            <p>Fait avec ❤️ et JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript principal -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
