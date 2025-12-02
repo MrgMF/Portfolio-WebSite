@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu Portfolio - Fodie Marega</title>
+    <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+    <!-- En-tête du jeu -->
+    <header class="game-header">
+        <div class="header-content">
+            <a href="index.html" class="btn-retour">← Retour au Portfolio</a>
+            <h1>🎮 Portfolio Game</h1>
+            <div class="score-display">Score: <span id="scoreValue">0</span></div>
+        </div>
+    </header>
+
+    <!-- Instructions du jeu -->
+    <div class="instructions" id="instructions">
+        <div class="instructions-content">
+            <h2>Comment jouer ?</h2>
+            <div class="controls">
+                <div class="control-item">
+                    <span class="key">←</span>
+                    <span class="key">→</span>
+                    <p>Déplacer le personnage</p>
+                </div>
+                <div class="control-item">
+                    <span class="key">ESPACE</span>
+                    <p>Sauter</p>
+                </div>
+            </div>
+            <p class="mission">🎯 Mission : Déplace-toi pour découvrir tous mes projets !</p>
+            <button class="btn-start" id="btnStart">Commencer à jouer</button>
+        </div>
+    </div>
+
+    <!-- Zone de jeu (Canvas) -->
+    <div class="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- Panneau d'information du projet -->
+        <div class="project-info" id="projectInfo" style="display: none;">
+            <button class="close-btn" id="closeProjectInfo">✕</button>
+            <div class="project-details">
+                <h3 id="projectTitle"></h3>
+                <p id="projectDescription"></p>
+                <div class="project-tech" id="projectTech"></div>
+                <button class="btn-voir-plus" id="btnVoirPlus">Voir plus de détails</button>
+            </div>
+        </div>
+
+        <!-- Message de félicitations -->
+        <div class="completion-message" id="completionMessage" style="display: none;">
+            <div class="message-content">
+                <h2>🎉 Félicitations !</h2>
+                <p>Vous avez découvert tous mes projets !</p>
+                <p class="final-score">Score final: <span id="finalScore">0</span></p>
+                <div class="message-buttons">
+                    <button class="btn-restart" id="btnRestart">Rejouer</button>
+                    <a href="index.html" class="btn-portfolio">Retour au Portfolio</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contrôles mobiles -->
+    <div class="mobile-controls">
+        <button class="control-btn" id="btnLeft">←</button>
+        <button class="control-btn" id="btnJump">↑</button>
+        <button class="control-btn" id="btnRight">→</button>
+    </div>
+
+    <!-- Barre de progression -->
+    <div class="progress-bar">
+        <div class="progress-text">Projets découverts: <span id="projectsFound">0</span>/<span id="totalProjects">5</span></div>
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- Scripts JavaScript du jeu -->
+    <script src="js/data.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
